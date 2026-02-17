@@ -1,0 +1,1 @@
+// Script pour la page Accueil (si besoin)

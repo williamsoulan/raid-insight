@@ -1,0 +1,66 @@
+.data-container {
+    /* Le conteneur principal (main) doit avoir une marge pour s'éloigner du bord */
+    padding: var(--px32) var(--px128); /* Utilise la marge large de ton topnav */
+}
+
+.charts-wrapper {
+    /* Ajout de l'espacement sur le conteneur */
+    display: flex;
+    flex-direction: row;
+    gap: var(--px32); /* Espace entre le graphique Boss et le graphique Trash */
+}
+
+.chart-panel {
+    /* Le panneau prend 50% de la largeur du wrapper */
+    flex: 1; /* Alternative à width: 50% qui est plus flexible en Flexbox */
+    min-width: 500px; /* Important pour que Flexbox gère la réduction de l'espace */
+    
+    /* Style du panneau pour ressembler au conteneur sombre de l'image */
+    background-color: var(--grey-800);
+    padding: var(--px24);
+    border-radius: var(--px8);
+    box-shadow: var(--shadow); /* Utilisation de ta variable d'ombre */
+}
+
+.chart-title {
+    /* Assurons-nous que le titre a une marge en bas */
+    margin: var(--px12);
+    color: var(--grey-100); /* Couleur pour le titre */
+    font-weight: var(--font-semibold);
+    font-size: var(--px16);
+}
+
+/* --- Responsive (pour mobile/petits écrans) --- */
+@media (max-width: 1256px) {
+    .charts-wrapper {
+        flex-direction: column; /* Empile les graphiques sur mobile */
+    }
+
+    .data-container {
+        padding: var(--px16) var(--px24); /* Réduit le padding sur mobile */
+    }
+    
+    .chart-panel {
+        width: auto; /* Retour à la largeur automatique */
+    }
+}
+
+
+.report-header {
+    background: #2b3035;
+    color: #e9ecef;
+    padding: 16px 20px;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+.report-header h2 {
+    margin: 0 0 6px 0;
+    font-size: 1.3rem;
+}
+
+.header-info span {
+    margin-right: 15px;
+    font-size: .9rem;
+    opacity: .85;
+}

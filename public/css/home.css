@@ -1,0 +1,168 @@
+/* --- SECTION HERO --- */
+.hero {
+    background-color: var(--grey-800);
+    text-align: center;
+    padding: var(--px96) var(--px24);
+}
+
+.hero h1 {
+    font-size: var(--px48);
+    font-weight: var(--font-bold);
+    color: var(--teal-200);
+    margin-bottom: var(--px24);
+}
+
+.hero p {
+    max-width: 800px;
+    margin: 0 auto var(--px32);
+    font-size: var(--px20);
+    font-weight: var(--font-regular);
+    line-height: 1.6;
+    color: var(--grey-200);
+}
+
+.hero .btn {
+    display: inline-block;
+    padding: var(--px16) var(--px32);
+    background: var(--teal-400);
+    color: var(--grey-900);
+    border-radius: var(--px8);
+    font-weight: var(--font-bold);
+    font-size: var(--px16);
+    text-decoration: none;
+    box-shadow: var(--shadow);
+    transition: background 0.2s;
+}
+
+.hero .btn:hover {
+    background: var(--teal-200);
+}
+
+/* --- SECTION FEATURES --- */
+.features {
+    padding: var(--px80) var(--px24);
+    text-align: center;
+    background-color: var(--grey-900);
+}
+
+.features h2 {
+    font-size: var(--px32);
+    font-weight: var(--font-bold);
+    margin-bottom: var(--px16);
+    color: var(--teal-200);
+}
+
+.features p {
+    max-width: 700px;
+    margin: 0 auto var(--px48);
+    color: var(--grey-200);
+    line-height: 1.5;
+}
+
+.features .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: var(--px24);
+}
+
+.features .card {
+    background-color: var(--grey-800);
+    padding: var(--px24);
+    border: 1px solid var(--grey-700);
+    border-radius: var(--px8);
+    text-align: left;
+    box-shadow: var(--shadow);
+}
+
+.features .card .icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: var(--px16);
+}
+
+.features .card h3 {
+    font-size: var(--px20);
+    font-weight: var(--font-semibold);
+    margin-bottom: var(--px12);
+    color: var(--teal-400);
+}
+
+.features .card p {
+    font-size: var(--px16);
+    color: var(--grey-200);
+    line-height: 1.5;
+}
+
+/* --- SECTION HOW IT WORKS --- */
+.how-it-works {
+    padding: var(--px80) var(--px24);
+    background-color: var(--grey-800);
+    text-align: center;
+}
+
+.how-it-works h2 {
+    font-size: var(--px32);
+    font-weight: var(--font-bold);
+    margin-bottom: var(--px16);
+    color: var(--teal-200);
+}
+
+.how-it-works p {
+    color: var(--grey-200);
+    margin-bottom: var(--px48);
+    font-size: var(--px16);
+}
+
+.how-it-works .steps {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--px32);
+}
+
+.how-it-works .step {
+    max-width: 280px;
+    text-align: center;
+}
+
+.how-it-works .step .number {
+    display: inline-block;
+    background-color: var(--teal-400);
+    color: var(--grey-900);
+    font-weight: var(--font-bold);
+    border-radius: 50%;
+    width: var(--px48);
+    height: var(--px48);
+    line-height: var(--px48);
+    margin-bottom: var(--px16);
+    font-size: var(--px20);
+}
+
+.how-it-works .step h3 {
+    font-size: var(--px20);
+    font-weight: var(--font-semibold);
+    margin-bottom: var(--px12);
+    color: var(--teal-200);
+}
+
+.how-it-works .step p {
+    font-size: var(--px16);
+    color: var(--grey-200);
+    line-height: 1.5;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: var(--px32);
+    }
+
+    .features .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .how-it-works .steps {
+        flex-direction: column;
+        align-items: center;
+    }
+}

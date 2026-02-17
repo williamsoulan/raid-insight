@@ -1,0 +1,1 @@
+// Fonctions utilitaires (ex. : fetch API, validation)

@@ -1,0 +1,96 @@
+.import-log {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--px32);
+    padding: var(--px16);
+    margin: var(--px16);
+    min-height: 600px;
+}
+
+.import-card {
+    background-color: var(--grey-800);
+    border: 1px solid var(--grey-700);
+    border-radius: var(--px8);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: var(--px24);
+    margin: var(--px24);
+    gap: var(--px32);
+    box-shadow: var(--shadow);
+    width: 100%;
+    max-width: 500px;
+}
+
+.card-header {
+    display: flex;
+    flex-direction: row;
+    align-self: flex-start;
+    gap: var(--px4);
+    font-size: 20px;
+    font-weight: var(--font-semibold);
+}
+
+.card-icon {
+    width: var(--px24);
+    height: var(--px24);
+}
+
+.import-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--px24);
+    width: 100%;
+}
+
+.import-form label {
+    display: block;
+    font-size: var(--px16);
+    color: var(--grey-100);
+    font-weight: var(--font-regular);
+    text-align: left;
+    padding-bottom: var(--px4);
+}
+
+.import-form input {
+    width: 100%;
+    padding: var(--px12);
+    box-sizing: border-box;
+    font-size: var(--px12);
+    color: var(--grey-900);
+    background-color: var(--grey-100);
+    border: 1px solid var(--grey-700);
+    border-radius: var(--px8);
+}
+
+.import-form input::placeholder {
+    color: var(--grey-500);
+    font-weight: var(--font-light);
+    font-size: var(--px12);
+}
+
+.input-message {
+    color: var(--danger);
+    font-size: var(--px12);
+    font-weight: var(--font-semibold);
+    height: var(--px4);
+    padding-top: var(--px4);
+}
+
+.import-btn {
+    width: 100%;
+    padding: var(--px12);
+    font-size: var(--px16);
+    font-weight: var(--font-bold);
+    color: var(--grey-900);
+    background-color: var(--teal-400);
+    border: none;
+    border-radius: var(--px8);
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.import-btn:hover {
+    background-color: var(--teal-200);
+}

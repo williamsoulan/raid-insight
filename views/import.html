@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Import</title>
+    <link rel="icon" type="image" href="/images/LOGO.svg">
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/import.css">
+    
+    <script defer src="https://kit.fontawesome.com/11b0093e02.js" crossorigin="anonymous"></script>
+    <script defer src="/js/import.js"></script>
+</head>
+<body>
+    <header class="topnav" id="myTopnav">
+        <div class="header-logo">
+            <a href="/" target="_self" rel="noopener">
+            <img src="/images/FULL LOGO.svg" alt="Logo" class="headerlogo">
+            </a>
+        </div>
+
+        <nav>
+            <a href="/import" class="nav-btn">Analyse</a>
+            <a href="#" class="a-text"><i class="fa-solid fa-user"></i>Log In</a>
+            <a href="#" class="a-text"><i class="fa-solid fa-arrow-right-to-bracket"></i>Sign Up</a>
+        </nav>
+    </header>
+
+    <div class="return" id="return">
+        <a href="/"><i class="fa-solid fa-arrow-left"></i>Back to home</a>
+    </div>
+
+    <main>
+        <section class="import-log">
+            <h2>Analyse Your Raid Log</h2>
+
+            <div class="import-card">
+                <div class="card-header">
+                    <img src="/images/link-45deg.svg" class="card-icon">
+                    <p>Import from Warcraft Logs URL</p>
+                </div>
+
+                <form class="import-form" method="post">
+                    <div class="form-group">
+                        <label for="log-url">Warcraft Logs URL</label>
+                        <input type="url" id="log-url" name="log-url" 
+                         placeholder="https://classic.warcraftlogs.com/reports/..." required>
+                        <div class="input-message"></div>
+                    </div>
+
+                    <button type="submit" class="import-btn">Import</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="socials">
+            <a href="https://discord.gg/vnXwHTZX9j" target="_blank" rel="noopener">
+                <img src="/images/discord-svgrepo-com (2) 1.svg" alt="Discord" class="footer-icon">
+            </a>
+
+            <a href="https://github.com/williamsoulan/raidinsight" target="_blank" rel="noopener">
+                <img src="/images/github-142-svgrepo-com 1.svg" alt="GitHub" class="footer-icon">
+            </a>
+        </div>
+
+        <div class="center-text">
+            <p>Log data from 
+            <a href="https://www.warcraftlogs.com/" target="_blank" rel="noopener">Warcraft Logs</a>.
+            </p>
+            <a href="privacy.html" target="_self" rel="noopener">Privacy Policy</a>
+        </div>
+
+        <div class="footer-logo">
+            <a href="/" target="_self" rel="noopener">
+            <img src="/images/FULL LOGO.svg" alt="Logo" class="footerlogo">
+        </a>
+        </div>
+    </footer>
+</body>
+</html>
