@@ -21,3 +21,4 @@ importBtn.addEventListener('click', (event) => {
     window.location.href = `/reports/${reportId}`;
 
 });
+
