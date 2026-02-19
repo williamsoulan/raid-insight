@@ -46,7 +46,6 @@ app.get("/reports/:code", (req, res) => {
 // OAUTH AUTHENTICATION
 // ============================================
 
-// Cache du token OAuth (évite les requêtes répétées, token valide ~1h)
 let cachedToken = null;
 let tokenExpiry = 0;
 
