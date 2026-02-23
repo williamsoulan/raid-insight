@@ -1,66 +1,53 @@
 .data-container {
-    /* Le conteneur principal (main) doit avoir une marge pour s'éloigner du bord */
-    padding: var(--px32) var(--px128); /* Utilise la marge large de ton topnav */
+    padding: var(--px32) var(--px128);
 }
 
 .charts-wrapper {
-    /* Ajout de l'espacement sur le conteneur */
     display: flex;
     flex-direction: row;
-    gap: var(--px32); /* Espace entre le graphique Boss et le graphique Trash */
+    gap: var(--px32);
 }
 
 .chart-panel {
-    /* Le panneau prend 50% de la largeur du wrapper */
-    flex: 1; /* Alternative à width: 50% qui est plus flexible en Flexbox */
-    min-width: 500px; /* Important pour que Flexbox gère la réduction de l'espace */
-    
-    /* Style du panneau pour ressembler au conteneur sombre de l'image */
+    flex: 1;
+    min-width: 500px;
     background-color: var(--grey-800);
     padding: var(--px24);
     border-radius: var(--px8);
-    box-shadow: var(--shadow); /* Utilisation de ta variable d'ombre */
+    box-shadow: var(--shadow);
 }
 
 .chart-title {
-    /* Assurons-nous que le titre a une marge en bas */
     margin: var(--px12);
-    color: var(--grey-100); /* Couleur pour le titre */
+    color: var(--grey-100);
     font-weight: var(--font-semibold);
     font-size: var(--px16);
 }
 
-/* --- Responsive (pour mobile/petits écrans) --- */
-@media (max-width: 1256px) {
-    .charts-wrapper {
-        flex-direction: column; /* Empile les graphiques sur mobile */
-    }
+.chart-inner-container canvas {
+    max-width: 100% !important;
+    height: auto !important;
+}
 
+/* Mobile (< 768px) */
+@media (max-width: 768px) {
     .data-container {
-        padding: var(--px16) var(--px24); /* Réduit le padding sur mobile */
+        padding: 0;
     }
-    
+
+    .charts-wrapper {
+        flex-direction: column;
+        gap: var(--px16);
+    }
+
     .chart-panel {
-        width: auto; /* Retour à la largeur automatique */
+        min-width: unset;
+        padding: var(--px8);
+        border-radius: 0;
     }
-}
 
-
-.report-header {
-    background: #2b3035;
-    color: #e9ecef;
-    padding: 16px 20px;
-    margin: 20px;
-    border-radius: 8px;
-}
-
-.report-header h2 {
-    margin: 0 0 6px 0;
-    font-size: 1.3rem;
-}
-
-.header-info span {
-    margin-right: 15px;
-    font-size: .9rem;
-    opacity: .85;
+    .chart-title {
+        font-size: var(--px14);
+        margin: var(--px8);
+    }
 }
